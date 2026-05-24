@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Smart RTL",
+  "version": "1.0",
+  "description": "Toggles RTL/LTR strictly for input fields, textareas, and contenteditable elements on the active page.",
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {},
+  "commands": {
+    "toggle-rtl": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E",
+        "mac": "Command+Shift+E"
+      },
+      "description": "Toggle text direction for inputs"
+    }
+  }
+}
